@@ -1,0 +1,18 @@
+{
+  "intensity": "stretch",
+  "filter": "gaussian3",
+  "segmentation": "otsu",
+  "morphology": [
+    [
+      "closing",
+      3
+    ]
+  ],
+  "min_area": 50,
+  "fixed": 60,
+  "adaptive_block": 31,
+  "adaptive_c": 3,
+  "pipeline_id": "P2",
+  "selection_rule": "Lowest validation MAE; ties by RMSE, runtime, then fixed candidate order",
+  "seed_text": "090242026"
+}

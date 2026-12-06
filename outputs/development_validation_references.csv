@@ -1,0 +1,16 @@
+﻿group,sequence,frame,image_file,track_file,seed_text,seed_integer,reference_count
+development,01,15,t015.tif,man_track015.tif,090242026,90242026,23
+development,01,19,t019.tif,man_track019.tif,090242026,90242026,23
+development,01,20,t020.tif,man_track020.tif,090242026,90242026,23
+development,01,27,t027.tif,man_track027.tif,090242026,90242026,24
+development,01,51,t051.tif,man_track051.tif,090242026,90242026,23
+development,01,72,t072.tif,man_track072.tif,090242026,90242026,21
+development,01,82,t082.tif,man_track082.tif,090242026,90242026,20
+development,01,83,t083.tif,man_track083.tif,090242026,90242026,20
+development,01,88,t088.tif,man_track088.tif,090242026,90242026,21
+development,01,89,t089.tif,man_track089.tif,090242026,90242026,21
+validation,01,2,t002.tif,man_track002.tif,090242026,90242026,23
+validation,01,35,t035.tif,man_track035.tif,090242026,90242026,24
+validation,01,39,t039.tif,man_track039.tif,090242026,90242026,24
+validation,01,63,t063.tif,man_track063.tif,090242026,90242026,21
+validation,01,64,t064.tif,man_track064.tif,090242026,90242026,21

@@ -1,0 +1,34 @@
+# Source datasets and all image/mask archives (never publish the source data)
+Fluo-N2DH-GOWT1/
+Fluo-C2DL-MSC/
+
+# Local runtime and caches
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+
+# Keep report previews and local PDF out of the source repository
+outputs/pdf_preview/
+outputs/Teknik_Rapor.pdf
+outputs/figures/*
+!outputs/figures/histograms.png
+!outputs/figures/temporal_counts.png
+
+# Keep reproducible numeric artifacts and configurations only
+outputs/*
+!outputs/selected_frames.csv
+!outputs/dataset_summary.csv
+!outputs/development_validation_references.csv
+!outputs/experiments.csv
+!outputs/pipeline_results.csv
+!outputs/final_pipeline.json
+!outputs/test_predictions_locked.csv
+!outputs/test_results.csv
+!outputs/test_metrics.csv
+!outputs/histogram_reference.npy
+!outputs/figures/
+outputs/figures/*
+!outputs/figures/histograms.png
+!outputs/figures/temporal_counts.png
+
