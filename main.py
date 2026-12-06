@@ -1,7 +1,7 @@
 """Fluo-N2DH-GOWT1 üzerinde klasik görüntü işleme ile hücre sayımı.
 
 Görüntü işleme adımlarında NumPy ve Pillow kullanıyorum.
-Çalıştırma: python main.py all --data-root Fluo-N2DH-GOWT1/Fluo-N2DH-GOWT1
+Çalıştırma: python main.py all --data-root Fluo-N2DH-GOWT1
 """
 # Halil İbrahim Bilen 244309024
 
@@ -45,7 +45,7 @@ OUT = BASE / "outputs"
 
 ART = OUT / "figures"
 
-DATA_DEFAULT = BASE / "Fluo-N2DH-GOWT1" / "Fluo-N2DH-GOWT1"
+DATA_DEFAULT = BASE / "Fluo-N2DH-GOWT1"
 
 
 
