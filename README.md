@@ -92,5 +92,5 @@ Bu ayarları `outputs/final_pipeline.json` dosyasına kaydettim. Test sonuçlar�
 
 Görüntü işleme aşamalarını klasik görüntü işleme yöntemleriyle gerçekleştirdim. Bu işlemleri Python üzerinde `NumPy` ve `Pillow` kütüphanelerini kullanarak geliştirdim.
 
-## Veri lisansı ve GitHub
-
+## GitHub
+https://github.com/halilbilen/244309024_SayisalGoruntu
